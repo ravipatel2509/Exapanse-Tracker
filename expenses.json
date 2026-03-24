@@ -1,0 +1,86 @@
+[
+    {
+        "date": "2026-02-04",
+        "category": "Food",
+        "amount": 10.0,
+        "description": "Buttermilk",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-06",
+        "category": "Food",
+        "amount": 30.0,
+        "description": "Nasto",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-07",
+        "category": "Shopping",
+        "amount": 4550.0,
+        "description": "clothes",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-08",
+        "category": "Food",
+        "amount": 150.0,
+        "description": "Dinner",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-10",
+        "category": "Transport",
+        "amount": 60.0,
+        "description": "BRTS",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-14",
+        "category": "Entertainment",
+        "amount": 400.0,
+        "description": "pool",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-15",
+        "category": "Food",
+        "amount": 80.0,
+        "description": "",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-16",
+        "category": "Food",
+        "amount": 60.0,
+        "description": "Vadapav & Tea",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-16",
+        "category": "Bills",
+        "amount": 9000.0,
+        "description": "PG rent",
+        "student_name": "Ravi Patel"
+    },
+    {
+        "date": "2026-02-12",
+        "category": "Other",
+        "amount": 50.0,
+        "description": "",
+        "student_name": "Rudra Usdadiya"
+    },
+    {
+        "date": "2026-02-07",
+        "category": "Entertainment",
+        "amount": 2200.0,
+        "description": "Movie",
+        "student_name": "Rudra Usdadiya"
+    },
+    {
+        "date": "2026-02-10",
+        "category": "Bills",
+        "amount": 566.0,
+        "description": "",
+        "student_name": "Rudra Usdadiya"
+    }
+]
